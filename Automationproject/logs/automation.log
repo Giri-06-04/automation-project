@@ -1,0 +1,1065 @@
+2026-10-29 20:16:50,794 : INFO : Browser launched - ParaBank opened
+2026-10-29 20:16:50,795 : INFO : Logger started successfully
+2026-10-29 20:16:50,796 : INFO : ParaBank application test started
+2026-10-29 20:16:51,165 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\test_logger_check.png
+2026-10-29 20:16:51,208 : WARNING : This is a warning message
+2026-10-29 20:16:51,209 : ERROR : This is an error message
+2026-10-29 20:16:51,211 : INFO : Logger test completed
+2026-10-29 20:17:30,936 : INFO : Browser launched - ParaBank opened
+2026-10-29 20:17:43,822 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-10-29 20:29:43,995 : INFO : Browser launched
+2026-10-29 20:29:43,998 : INFO : ===== Test Started: testCases/registration_test.py::test_registration =====
+2026-10-29 20:29:56,356 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-10-29 20:29:56,357 : INFO : Test PASSED: testCases/registration_test.py::test_registration
+2026-10-29 20:29:56,358 : INFO : ===== Test Finished: testCases/registration_test.py::test_registration =====
+2026-10-29 20:29:56,361 : INFO : ===== Test Started: testCases/registration_test.py::test_open_new_acc =====
+2026-10-29 20:30:03,478 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-10-29 20:30:03,479 : INFO : Test PASSED: testCases/registration_test.py::test_open_new_acc
+2026-10-29 20:30:03,480 : INFO : ===== Test Finished: testCases/registration_test.py::test_open_new_acc =====
+2026-10-29 20:30:03,483 : INFO : ===== Test Started: testCases/registration_test.py::test_transfer_funds =====
+2026-10-29 20:30:08,375 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-10-29 20:30:08,375 : INFO : Test PASSED: testCases/registration_test.py::test_transfer_funds
+2026-10-29 20:30:08,377 : INFO : ===== Test Finished: testCases/registration_test.py::test_transfer_funds =====
+2026-10-29 20:30:08,378 : INFO : ===== Test Started: testCases/registration_test.py::test_bill_pay =====
+2026-10-29 20:30:13,876 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-10-29 20:30:13,877 : INFO : Test PASSED: testCases/registration_test.py::test_bill_pay
+2026-10-29 20:30:13,878 : INFO : ===== Test Finished: testCases/registration_test.py::test_bill_pay =====
+2026-10-29 20:30:13,880 : INFO : ===== Test Started: testCases/registration_test.py::test_fund_transactions =====
+2026-10-29 20:30:19,473 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\fund_transactions.png
+2026-10-29 20:30:19,473 : INFO : Test PASSED: testCases/registration_test.py::test_fund_transactions
+2026-10-29 20:30:19,474 : INFO : ===== Test Finished: testCases/registration_test.py::test_fund_transactions =====
+2026-10-29 20:30:19,476 : INFO : ===== Test Started: testCases/registration_test.py::test_update_contact_info =====
+2026-10-29 20:30:24,750 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-10-29 20:30:24,750 : INFO : Test PASSED: testCases/registration_test.py::test_update_contact_info
+2026-10-29 20:30:24,751 : INFO : ===== Test Finished: testCases/registration_test.py::test_update_contact_info =====
+2026-10-29 20:30:24,754 : INFO : ===== Test Started: testCases/registration_test.py::test_request_loan =====
+2026-10-29 20:30:29,661 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-10-29 20:30:29,661 : INFO : Test PASSED: testCases/registration_test.py::test_request_loan
+2026-10-29 20:30:29,662 : INFO : ===== Test Finished: testCases/registration_test.py::test_request_loan =====
+2026-10-29 20:30:29,664 : INFO : ===== Test Started: testCases/registration_test.py::test_logout =====
+2026-10-29 20:30:32,499 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-10-29 20:30:32,499 : INFO : Test PASSED: testCases/registration_test.py::test_logout
+2026-10-29 20:30:32,501 : INFO : ===== Test Finished: testCases/registration_test.py::test_logout =====
+2026-10-29 20:32:31,953 : INFO : Browser launched
+2026-10-29 20:32:31,954 : INFO : ===== Test Started: testCases/registration_test.py::test_registration =====
+2026-10-29 20:32:44,607 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-10-29 20:32:44,607 : INFO : Test PASSED: testCases/registration_test.py::test_registration
+2026-10-29 20:32:44,608 : INFO : ===== Test Finished: testCases/registration_test.py::test_registration =====
+2026-10-29 20:32:44,610 : INFO : ===== Test Started: testCases/registration_test.py::test_open_new_acc =====
+2026-10-29 20:32:52,295 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-10-29 20:32:52,296 : INFO : Test PASSED: testCases/registration_test.py::test_open_new_acc
+2026-10-29 20:32:52,297 : INFO : ===== Test Finished: testCases/registration_test.py::test_open_new_acc =====
+2026-10-29 20:32:52,300 : INFO : ===== Test Started: testCases/registration_test.py::test_transfer_funds =====
+2026-10-29 20:32:57,089 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-10-29 20:32:57,089 : INFO : Test PASSED: testCases/registration_test.py::test_transfer_funds
+2026-10-29 20:32:57,090 : INFO : ===== Test Finished: testCases/registration_test.py::test_transfer_funds =====
+2026-10-29 20:32:57,093 : INFO : ===== Test Started: testCases/registration_test.py::test_bill_pay =====
+2026-10-29 20:33:02,784 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-10-29 20:33:02,785 : INFO : Test PASSED: testCases/registration_test.py::test_bill_pay
+2026-10-29 20:33:02,786 : INFO : ===== Test Finished: testCases/registration_test.py::test_bill_pay =====
+2026-10-29 20:33:02,788 : INFO : ===== Test Started: testCases/registration_test.py::test_fund_transactions =====
+2026-10-29 20:33:08,492 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\fund_transactions.png
+2026-10-29 20:33:08,492 : INFO : Test PASSED: testCases/registration_test.py::test_fund_transactions
+2026-10-29 20:33:08,493 : INFO : ===== Test Finished: testCases/registration_test.py::test_fund_transactions =====
+2026-10-29 20:33:08,497 : INFO : ===== Test Started: testCases/registration_test.py::test_update_contact_info =====
+2026-10-29 20:33:13,755 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-10-29 20:33:13,756 : INFO : Test PASSED: testCases/registration_test.py::test_update_contact_info
+2026-10-29 20:33:13,757 : INFO : ===== Test Finished: testCases/registration_test.py::test_update_contact_info =====
+2026-10-29 20:33:13,759 : INFO : ===== Test Started: testCases/registration_test.py::test_request_loan =====
+2026-10-29 20:33:19,231 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-10-29 20:33:19,232 : INFO : Test PASSED: testCases/registration_test.py::test_request_loan
+2026-10-29 20:33:19,233 : INFO : ===== Test Finished: testCases/registration_test.py::test_request_loan =====
+2026-10-29 20:33:19,235 : INFO : ===== Test Started: testCases/registration_test.py::test_logout =====
+2026-10-29 20:33:22,317 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-10-29 20:33:22,317 : INFO : Test PASSED: testCases/registration_test.py::test_logout
+2026-10-29 20:33:22,318 : INFO : ===== Test Finished: testCases/registration_test.py::test_logout =====
+2026-10-30 10:28:35,295 : INFO : Browser launched
+2026-10-30 10:28:35,298 : INFO : ===== Test Started: testCases/registration_test.py::test_registration =====
+2026-10-30 10:28:47,560 : INFO : registraion success
+2026-10-30 10:28:47,698 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-10-30 10:28:47,698 : INFO : Test PASSED: testCases/registration_test.py::test_registration
+2026-10-30 10:28:47,701 : INFO : ===== Test Finished: testCases/registration_test.py::test_registration =====
+2026-10-30 10:28:47,704 : INFO : ===== Test Started: testCases/registration_test.py::test_open_new_acc =====
+2026-10-30 10:28:54,495 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-10-30 10:28:54,495 : INFO : Test PASSED: testCases/registration_test.py::test_open_new_acc
+2026-10-30 10:28:54,496 : INFO : ===== Test Finished: testCases/registration_test.py::test_open_new_acc =====
+2026-10-30 10:28:54,497 : INFO : ===== Test Started: testCases/registration_test.py::test_transfer_funds =====
+2026-10-30 10:28:59,249 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-10-30 10:28:59,249 : INFO : Test PASSED: testCases/registration_test.py::test_transfer_funds
+2026-10-30 10:28:59,250 : INFO : ===== Test Finished: testCases/registration_test.py::test_transfer_funds =====
+2026-10-30 10:28:59,251 : INFO : ===== Test Started: testCases/registration_test.py::test_bill_pay =====
+2026-10-30 10:29:04,669 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-10-30 10:29:04,669 : INFO : Test PASSED: testCases/registration_test.py::test_bill_pay
+2026-10-30 10:29:04,670 : INFO : ===== Test Finished: testCases/registration_test.py::test_bill_pay =====
+2026-10-30 10:29:04,672 : INFO : ===== Test Started: testCases/registration_test.py::test_fund_transactions =====
+2026-10-30 10:29:19,427 : ERROR : Test FAILED: testCases/registration_test.py::test_fund_transactions - Message: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id='transactionBody']/tr/td[2]/a"}
+  (Session info: chrome=157.0.8103.27); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff600758ad5]
+	(No symbol) [0x7ff600661540]
+	(No symbol) [0x7ff6004e2fe3]
+	(No symbol) [0x7ff600d04561]
+	(No symbol) [0x7ff600d047bc]
+	(No symbol) [0x7ff600d326a7]
+	(No symbol) [0x7ff600516131]
+	(No symbol) [0x7ff6004fbaf9]
+	(No symbol) [0x7ff6004fce23]
+	(No symbol) [0x7ff600be31d1]
+	(No symbol) [0x7ff600c08b9b]
+	(No symbol) [0x7ff600bfcf38]
+	(No symbol) [0x7ff60087e16e]
+	(No symbol) [0x7ff600670545]
+	(No symbol) [0x7ff60066b544]
+	(No symbol) [0x7ff60066b6d4]
+	(No symbol) [0x7ff6006544fc]
+	(No symbol) [0x7ffd6928dda7]
+	(No symbol) [0x7ffd6a3dee4c]
+
+2026-10-30 10:29:19,769 : INFO : ===== Test Finished: testCases/registration_test.py::test_fund_transactions =====
+2026-10-30 10:29:19,772 : INFO : ===== Test Started: testCases/registration_test.py::test_update_contact_info =====
+2026-10-30 10:29:24,826 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-10-30 10:29:24,826 : INFO : Test PASSED: testCases/registration_test.py::test_update_contact_info
+2026-10-30 10:29:24,827 : INFO : ===== Test Finished: testCases/registration_test.py::test_update_contact_info =====
+2026-10-30 10:29:24,829 : INFO : ===== Test Started: testCases/registration_test.py::test_request_loan =====
+2026-10-30 10:29:29,690 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-10-30 10:29:29,690 : INFO : Test PASSED: testCases/registration_test.py::test_request_loan
+2026-10-30 10:29:29,691 : INFO : ===== Test Finished: testCases/registration_test.py::test_request_loan =====
+2026-10-30 10:29:29,692 : INFO : ===== Test Started: testCases/registration_test.py::test_logout =====
+2026-10-30 10:29:33,205 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-10-30 10:29:33,206 : INFO : Test PASSED: testCases/registration_test.py::test_logout
+2026-10-30 10:29:33,207 : INFO : ===== Test Finished: testCases/registration_test.py::test_logout =====
+2026-10-30 10:49:08,444 : INFO : Browser launched
+2026-10-30 10:49:08,446 : INFO : ===== START: test_registration =====
+2026-10-30 10:49:14,969 : INFO : registration success
+2026-10-30 10:49:15,114 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-10-30 10:49:15,114 : INFO : ===== END: test_registration - PASSED =====
+2026-10-30 10:49:15,122 : INFO : ===== START: test_open_new_acc =====
+2026-10-30 10:49:16,797 : INFO : New SAVINGS account opened
+2026-10-30 10:49:16,921 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-10-30 10:49:16,921 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-10-30 10:49:16,925 : INFO : ===== START: test_transfer_funds =====
+2026-10-30 10:49:17,489 : INFO : Funds transferred 60
+2026-10-30 10:49:17,599 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-10-30 10:49:17,599 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-10-30 10:49:17,603 : INFO : ===== START: test_bill_pay =====
+2026-10-30 10:49:18,834 : INFO : Bill pay completed
+2026-10-30 10:49:18,930 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-10-30 10:49:18,931 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-10-30 10:49:18,936 : INFO : ===== START: test_fund_transactions =====
+2026-10-30 10:49:31,106 : INFO : ===== START: test_update_contact_info =====
+2026-10-30 10:49:36,869 : INFO : Contact info updated
+2026-10-30 10:49:36,991 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-10-30 10:49:36,991 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-10-30 10:49:36,998 : INFO : ===== START: test_request_loan =====
+2026-10-30 10:49:40,131 : INFO : Loan requested 6000
+2026-10-30 10:49:40,329 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-10-30 10:49:40,329 : INFO : ===== END: test_request_loan - PASSED =====
+2026-10-30 10:49:40,337 : INFO : ===== START: test_logout =====
+2026-10-30 10:49:42,134 : INFO : Logged out
+2026-10-30 10:49:42,384 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-10-30 10:49:42,384 : INFO : ===== END: test_logout - PASSED =====
+2026-10-30 10:51:56,859 : INFO : Browser launched
+2026-10-30 10:51:56,863 : INFO : ===== START: test_registration =====
+2026-10-30 10:52:02,859 : INFO : registration success
+2026-10-30 10:52:02,997 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-10-30 10:52:02,997 : INFO : ===== END: test_registration - PASSED =====
+2026-10-30 10:52:03,001 : INFO : ===== START: test_open_new_acc =====
+2026-10-30 10:52:05,067 : INFO : ===== START: test_transfer_funds =====
+2026-10-30 10:52:05,141 : INFO : ===== START: test_bill_pay =====
+2026-10-30 10:52:05,196 : INFO : ===== START: test_fund_transactions =====
+2026-10-30 10:52:05,246 : INFO : ===== START: test_update_contact_info =====
+2026-10-30 10:52:05,307 : INFO : ===== START: test_request_loan =====
+2026-10-30 10:52:05,373 : INFO : ===== START: test_logout =====
+2026-10-30 10:53:48,864 : INFO : Browser launched
+2026-10-30 10:54:05,267 : INFO : Browser launched
+2026-10-30 10:54:39,878 : INFO : Browser launched
+2026-10-30 10:54:39,880 : INFO : ===== START: test_registration =====
+2026-10-30 10:54:51,610 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\login_page.png
+2026-10-30 10:54:51,610 : INFO : ===== END: test_registration - PASSED =====
+2026-10-30 10:54:51,619 : INFO : ===== START: test_open_new_acc =====
+2026-10-30 10:54:55,674 : INFO : New SAVINGS account opened
+2026-10-30 10:54:55,880 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-10-30 10:54:55,880 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-10-30 10:54:55,891 : INFO : ===== START: test_transfer_funds =====
+2026-10-30 10:54:58,653 : INFO : Funds transferred 60
+2026-10-30 10:54:58,826 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-10-30 10:54:58,826 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-10-30 10:54:58,832 : INFO : ===== START: test_bill_pay =====
+2026-10-30 10:55:01,263 : INFO : Bill pay completed
+2026-10-30 10:55:01,379 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-10-30 10:55:01,379 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-10-30 10:55:01,383 : INFO : ===== START: test_fund_transactions =====
+2026-10-30 10:55:13,460 : INFO : ===== START: test_update_contact_info =====
+2026-10-30 10:55:14,511 : INFO : Contact info updated
+2026-10-30 10:55:14,595 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-10-30 10:55:14,595 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-10-30 10:55:14,599 : INFO : ===== START: test_request_loan =====
+2026-10-30 10:55:15,292 : INFO : Loan requested 6000
+2026-10-30 10:55:15,407 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-10-30 10:55:15,407 : INFO : ===== END: test_request_loan - PASSED =====
+2026-10-30 10:55:15,413 : INFO : ===== START: test_logout =====
+2026-10-30 10:55:16,720 : INFO : Logged out
+2026-10-30 10:55:16,871 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-10-30 10:55:16,872 : INFO : ===== END: test_logout - PASSED =====
+2026-10-30 10:55:48,903 : INFO : Browser launched
+2026-10-30 10:55:48,906 : INFO : ===== START: test_registration =====
+2026-10-30 10:56:00,024 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\login_page.png
+2026-10-30 10:56:00,024 : INFO : ===== END: test_registration - PASSED =====
+2026-10-30 10:56:00,029 : INFO : ===== START: test_open_new_acc =====
+2026-10-30 10:56:01,964 : INFO : New SAVINGS account opened
+2026-10-30 10:56:02,058 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-10-30 10:56:02,059 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-10-30 10:56:02,062 : INFO : ===== START: test_transfer_funds =====
+2026-10-30 10:56:02,914 : INFO : Funds transferred 60
+2026-10-30 10:56:03,027 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-10-30 10:56:03,027 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-10-30 10:56:03,031 : INFO : ===== START: test_bill_pay =====
+2026-10-30 10:56:03,997 : INFO : Bill pay completed
+2026-10-30 10:56:04,098 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-10-30 10:56:04,098 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-10-30 10:56:04,101 : INFO : ===== START: test_fund_transactions =====
+2026-10-30 10:56:06,155 : INFO : Fund transactions checked
+2026-10-30 10:56:06,286 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\fund_transactions.png
+2026-10-30 10:56:06,286 : INFO : ===== END: test_fund_transactions - PASSED =====
+2026-10-30 10:56:06,293 : INFO : ===== START: test_update_contact_info =====
+2026-10-30 10:56:07,447 : INFO : Contact info updated
+2026-10-30 10:56:07,547 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-10-30 10:56:07,547 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-10-30 10:56:07,551 : INFO : ===== START: test_request_loan =====
+2026-10-30 10:56:08,309 : INFO : Loan requested 6000
+2026-10-30 10:56:08,459 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-10-30 10:56:08,460 : INFO : ===== END: test_request_loan - PASSED =====
+2026-10-30 10:56:08,465 : INFO : ===== START: test_logout =====
+2026-10-30 10:56:09,546 : INFO : Logged out
+2026-10-30 10:56:09,737 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-10-30 10:56:09,738 : INFO : ===== END: test_logout - PASSED =====
+2026-10-30 11:20:50,604 : INFO : Browser launched
+2026-10-30 11:20:50,606 : INFO : ===== START: test_registration =====
+2026-10-30 11:20:57,003 : INFO : registration success
+2026-10-30 11:20:57,140 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-10-30 11:20:57,140 : INFO : ===== END: test_registration - PASSED =====
+2026-10-30 11:20:57,145 : INFO : ===== START: test_open_new_acc =====
+2026-10-30 11:20:58,785 : INFO : New SAVINGS account opened
+2026-10-30 11:20:58,895 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-10-30 11:20:58,895 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-10-30 11:20:58,898 : INFO : ===== START: test_transfer_funds =====
+2026-10-30 11:20:59,498 : INFO : Funds transferred 60
+2026-10-30 11:20:59,605 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-10-30 11:20:59,605 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-10-30 11:20:59,609 : INFO : ===== START: test_bill_pay =====
+2026-10-30 11:21:00,914 : INFO : Bill pay completed
+2026-10-30 11:21:00,998 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-10-30 11:21:00,998 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-10-30 11:21:00,999 : INFO : ===== START: test_fund_transactions =====
+2026-10-30 11:21:12,963 : INFO : ===== START: test_update_contact_info =====
+2026-10-30 11:21:14,110 : INFO : Contact info updated
+2026-10-30 11:21:14,246 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-10-30 11:21:14,247 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-10-30 11:21:14,249 : INFO : ===== START: test_request_loan =====
+2026-10-30 11:21:14,933 : INFO : Loan requested 6000
+2026-10-30 11:21:15,059 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-10-30 11:21:15,059 : INFO : ===== END: test_request_loan - PASSED =====
+2026-10-30 11:21:15,062 : INFO : ===== START: test_logout =====
+2026-10-30 11:21:16,122 : INFO : Logged out
+2026-10-30 11:21:16,300 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-10-30 11:21:16,300 : INFO : ===== END: test_logout - PASSED =====
+2026-10-30 15:43:45,763 : INFO : Browser launched
+2026-10-30 15:43:45,772 : INFO : ===== START: test_registration =====
+2026-10-30 15:43:52,409 : INFO : registration success
+2026-10-30 15:43:52,551 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-10-30 15:43:52,552 : INFO : ===== END: test_registration - PASSED =====
+2026-10-30 15:43:52,558 : INFO : ===== START: test_open_new_acc =====
+2026-10-30 15:43:54,321 : INFO : New SAVINGS account opened
+2026-10-30 15:43:54,436 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-10-30 15:43:54,437 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-10-30 15:43:54,440 : INFO : ===== START: test_transfer_funds =====
+2026-10-30 15:43:57,474 : INFO : Funds transferred 60
+2026-10-30 15:43:57,677 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-10-30 15:43:57,678 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-10-30 15:43:57,709 : INFO : ===== START: test_bill_pay =====
+2026-10-30 15:44:00,439 : INFO : Bill pay completed
+2026-10-30 15:44:00,561 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-10-30 15:44:00,562 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-10-30 15:44:00,565 : INFO : ===== START: test_fund_transactions =====
+2026-10-30 15:44:13,119 : INFO : ===== START: test_update_contact_info =====
+2026-10-30 15:44:14,589 : INFO : Contact info updated
+2026-10-30 15:44:14,707 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-10-30 15:44:14,707 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-10-30 15:44:14,710 : INFO : ===== START: test_request_loan =====
+2026-10-30 15:44:15,547 : INFO : Loan requested 6000
+2026-10-30 15:44:15,685 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-10-30 15:44:15,685 : INFO : ===== END: test_request_loan - PASSED =====
+2026-10-30 15:44:15,688 : INFO : ===== START: test_logout =====
+2026-10-30 15:44:16,999 : INFO : Logged out
+2026-10-30 15:44:17,169 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-10-30 15:44:17,169 : INFO : ===== END: test_logout - PASSED =====
+2026-10-30 15:45:49,143 : INFO : Browser launched
+2026-10-30 15:45:49,146 : INFO : ===== START: test_registration =====
+2026-10-30 15:45:49,186 : INFO : Browser launched
+2026-10-30 15:45:49,190 : INFO : ===== START: test_transfer_funds =====
+2026-10-30 15:45:59,552 : INFO : ===== START: test_bill_pay =====
+2026-10-30 15:46:01,297 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\login_page.png
+2026-10-30 15:46:01,298 : INFO : ===== END: test_registration - PASSED =====
+2026-10-30 15:46:01,306 : INFO : ===== START: test_open_new_acc =====
+2026-10-30 15:46:03,598 : INFO : New SAVINGS account opened
+2026-10-30 15:46:03,780 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-10-30 15:46:03,780 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-10-30 15:46:03,789 : INFO : ===== START: test_update_contact_info =====
+2026-10-30 15:46:06,056 : INFO : Contact info updated
+2026-10-30 15:46:06,227 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-10-30 15:46:06,228 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-10-30 15:46:06,234 : INFO : ===== START: test_request_loan =====
+2026-10-30 15:46:08,093 : INFO : Loan requested 6000
+2026-10-30 15:46:08,263 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-10-30 15:46:08,263 : INFO : ===== END: test_request_loan - PASSED =====
+2026-10-30 15:46:08,269 : INFO : ===== START: test_logout =====
+2026-10-30 15:46:09,656 : INFO : ===== START: test_fund_transactions =====
+2026-10-30 15:46:11,710 : INFO : Logged out
+2026-10-30 15:46:11,927 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-10-30 15:46:11,927 : INFO : ===== END: test_logout - PASSED =====
+2026-10-30 15:46:53,128 : INFO : Browser launched
+2026-10-30 15:46:53,131 : INFO : ===== START: test_registration =====
+2026-10-30 15:46:59,556 : INFO : registration success
+2026-10-30 15:46:59,697 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-10-30 15:46:59,697 : INFO : ===== END: test_registration - PASSED =====
+2026-10-30 15:46:59,701 : INFO : ===== START: test_open_new_acc =====
+2026-10-30 15:47:01,447 : INFO : New SAVINGS account opened
+2026-10-30 15:47:01,565 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-10-30 15:47:01,565 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-10-30 15:47:01,567 : INFO : ===== START: test_transfer_funds =====
+2026-10-30 15:47:02,130 : INFO : Funds transferred 60
+2026-10-30 15:47:02,292 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-10-30 15:47:02,293 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-10-30 15:47:02,295 : INFO : ===== START: test_bill_pay =====
+2026-10-30 15:47:03,608 : INFO : Bill pay completed
+2026-10-30 15:47:03,712 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-10-30 15:47:03,713 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-10-30 15:47:03,716 : INFO : ===== START: test_fund_transactions =====
+2026-10-30 15:47:06,453 : INFO : Fund transactions checked
+2026-10-30 15:47:06,606 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\fund_transactions.png
+2026-10-30 15:47:06,607 : INFO : ===== END: test_fund_transactions - PASSED =====
+2026-10-30 15:47:06,611 : INFO : ===== START: test_update_contact_info =====
+2026-10-30 15:47:08,584 : INFO : Contact info updated
+2026-10-30 15:47:08,711 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-10-30 15:47:08,711 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-10-30 15:47:08,715 : INFO : ===== START: test_request_loan =====
+2026-10-30 15:47:10,453 : INFO : Loan requested 6000
+2026-10-30 15:47:10,572 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-10-30 15:47:10,572 : INFO : ===== END: test_request_loan - PASSED =====
+2026-10-30 15:47:10,575 : INFO : ===== START: test_logout =====
+2026-10-30 15:47:12,019 : INFO : Logged out
+2026-10-30 15:47:12,183 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-10-30 15:47:12,183 : INFO : ===== END: test_logout - PASSED =====
+2026-10-30 15:50:20,491 : INFO : Browser launched
+2026-10-30 15:50:20,494 : INFO : ===== START: test_registration =====
+2026-10-30 15:50:27,197 : INFO : registration success
+2026-10-30 15:50:27,332 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-10-30 15:50:27,332 : INFO : ===== END: test_registration - PASSED =====
+2026-10-30 15:50:27,337 : INFO : ===== START: test_open_new_acc =====
+2026-10-30 15:50:30,301 : INFO : ===== START: test_transfer_funds =====
+2026-10-30 15:50:30,365 : INFO : ===== START: test_bill_pay =====
+2026-10-30 15:50:30,412 : INFO : ===== START: test_fund_transactions =====
+2026-10-30 15:50:30,473 : INFO : ===== START: test_update_contact_info =====
+2026-10-30 15:50:30,528 : INFO : ===== START: test_request_loan =====
+2026-10-30 15:50:30,725 : INFO : ===== START: test_logout =====
+2026-10-30 15:50:42,945 : INFO : Browser launched
+2026-10-30 15:50:42,947 : INFO : ===== START: test_registration =====
+2026-10-30 15:50:49,569 : INFO : registration success
+2026-10-30 15:50:49,700 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-10-30 15:50:49,700 : INFO : ===== END: test_registration - PASSED =====
+2026-10-30 15:50:49,707 : INFO : ===== START: test_open_new_acc =====
+2026-10-30 15:50:51,458 : INFO : New SAVINGS account opened
+2026-10-30 15:50:51,559 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-10-30 15:50:51,559 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-10-30 15:50:51,563 : INFO : ===== START: test_transfer_funds =====
+2026-10-30 15:50:52,434 : INFO : Funds transferred 60
+2026-10-30 15:50:52,562 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-10-30 15:50:52,562 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-10-30 15:50:52,565 : INFO : ===== START: test_bill_pay =====
+2026-10-30 15:50:54,005 : INFO : Bill pay completed
+2026-10-30 15:50:54,143 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-10-30 15:50:54,144 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-10-30 15:50:54,147 : INFO : ===== START: test_fund_transactions =====
+2026-10-30 15:50:56,476 : INFO : Fund transactions checked
+2026-10-30 15:50:56,598 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\fund_transactions.png
+2026-10-30 15:50:56,598 : INFO : ===== END: test_fund_transactions - PASSED =====
+2026-10-30 15:50:56,602 : INFO : ===== START: test_update_contact_info =====
+2026-10-30 15:50:58,046 : INFO : Contact info updated
+2026-10-30 15:50:58,179 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-10-30 15:50:58,179 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-10-30 15:50:58,182 : INFO : ===== START: test_request_loan =====
+2026-10-30 15:50:58,905 : INFO : Loan requested 6000
+2026-10-30 15:50:59,008 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-10-30 15:50:59,008 : INFO : ===== END: test_request_loan - PASSED =====
+2026-10-30 15:50:59,011 : INFO : ===== START: test_logout =====
+2026-10-30 15:51:00,284 : INFO : Logged out
+2026-10-30 15:51:00,464 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-10-30 15:51:00,465 : INFO : ===== END: test_logout - PASSED =====
+2026-10-31 20:53:14,506 : INFO : Browser launched
+2026-10-31 20:53:14,508 : INFO : ===== START: test_registration =====
+2026-10-31 20:53:20,980 : INFO : registration success
+2026-10-31 20:53:21,120 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-10-31 20:53:21,121 : INFO : ===== END: test_registration - PASSED =====
+2026-10-31 20:54:16,349 : INFO : Browser launched
+2026-10-31 20:54:16,352 : INFO : ===== START: test_registration =====
+2026-10-31 20:55:02,199 : INFO : Browser launched
+2026-10-31 20:55:02,205 : INFO : ===== START: test_registration =====
+2026-10-31 20:55:13,044 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\login_page.png
+2026-10-31 20:55:13,044 : INFO : ===== END: test_registration - PASSED =====
+2026-10-31 20:56:19,114 : INFO : Browser launched
+2026-10-31 20:56:19,116 : INFO : ===== START: test_open_new_acc =====
+2026-10-31 20:59:16,629 : INFO : Browser launched
+2026-10-31 20:59:16,631 : INFO : ===== START: test_open_new_acc =====
+2026-10-31 20:59:43,124 : INFO : Browser launched
+2026-10-31 20:59:43,126 : INFO : ===== START: test_open_new_acc =====
+2026-10-31 20:59:51,207 : INFO : New SAVINGS account opened
+2026-10-31 20:59:51,340 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-10-31 20:59:51,341 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-10-31 21:02:50,274 : INFO : Browser launched
+2026-10-31 21:02:50,275 : INFO : ===== START: test_transfer_funds =====
+2026-10-31 21:04:28,008 : INFO : Browser launched
+2026-10-31 21:04:28,010 : INFO : ===== START: test_transfer_funds =====
+2026-10-31 21:04:33,125 : INFO : Funds transferred 60
+2026-10-31 21:04:33,254 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-10-31 21:04:33,254 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-10-31 21:05:03,870 : INFO : Browser launched
+2026-10-31 21:05:03,873 : INFO : ===== START: test_bill_pay =====
+2026-10-31 21:05:09,052 : INFO : Bill pay completed
+2026-10-31 21:05:09,182 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-10-31 21:05:09,183 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-10-31 21:05:22,616 : INFO : Browser launched
+2026-10-31 21:05:22,618 : INFO : ===== START: test_fund_transactions =====
+2026-10-31 21:05:56,669 : INFO : Browser launched
+2026-10-31 21:05:56,672 : INFO : ===== START: test_fund_transactions =====
+2026-10-31 21:06:03,288 : INFO : Fund transactions checked
+2026-10-31 21:06:03,438 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\fund_transactions.png
+2026-10-31 21:06:03,438 : INFO : ===== END: test_fund_transactions - PASSED =====
+2026-10-31 21:06:15,319 : INFO : Browser launched
+2026-10-31 21:06:15,322 : INFO : ===== START: test_update_contact_info =====
+2026-10-31 21:06:20,373 : INFO : Contact info updated
+2026-10-31 21:06:20,521 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-10-31 21:06:20,521 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-10-31 21:06:31,185 : INFO : Browser launched
+2026-10-31 21:06:31,188 : INFO : ===== START: test_request_loan =====
+2026-10-31 21:06:36,405 : INFO : Loan requested 6000
+2026-10-31 21:06:36,544 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-10-31 21:06:36,544 : INFO : ===== END: test_request_loan - PASSED =====
+2026-10-31 21:06:50,229 : INFO : Browser launched
+2026-10-31 21:06:50,232 : INFO : ===== START: test_logout =====
+2026-10-31 21:06:55,193 : INFO : Logged out
+2026-10-31 21:06:55,417 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-10-31 21:06:55,418 : INFO : ===== END: test_logout - PASSED =====
+2026-10-31 22:19:30,686 : INFO : Browser launched
+2026-10-31 22:19:30,688 : INFO : ===== START: test_registration =====
+2026-10-31 22:19:37,848 : INFO : registration success
+2026-10-31 22:19:37,984 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-10-31 22:19:37,985 : INFO : ===== END: test_registration - PASSED =====
+2026-10-31 22:20:20,977 : INFO : Browser launched
+2026-10-31 22:20:20,980 : INFO : ===== START: test_registration =====
+2026-10-31 22:20:26,981 : INFO : registration success
+2026-10-31 22:20:27,132 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-10-31 22:20:27,132 : INFO : ===== END: test_registration - PASSED =====
+2026-10-31 22:21:24,534 : INFO : Browser launched
+2026-10-31 22:21:24,536 : INFO : ===== START: test_registration =====
+2026-10-31 22:21:31,378 : INFO : registration success
+2026-10-31 22:21:31,516 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-10-31 22:21:31,516 : INFO : ===== END: test_registration - PASSED =====
+2026-10-31 22:21:44,775 : INFO : Browser launched
+2026-10-31 22:21:44,777 : INFO : ===== START: test_registration =====
+2026-10-31 22:21:51,191 : INFO : registration success
+2026-10-31 22:21:51,298 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-10-31 22:21:51,299 : INFO : ===== END: test_registration - PASSED =====
+2026-10-31 22:38:46,849 : INFO : Browser launched
+2026-10-31 22:38:46,851 : INFO : ===== START: test_registration =====
+2026-10-31 22:39:38,046 : INFO : Browser launched
+2026-10-31 22:39:38,048 : INFO : ===== START: test_registration =====
+2026-10-31 22:40:19,688 : INFO : Browser launched
+2026-10-31 22:40:19,690 : INFO : ===== START: test_registration =====
+2026-10-31 22:40:26,290 : INFO : registration success
+2026-10-31 22:40:26,417 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-10-31 22:40:26,417 : INFO : ===== END: test_registration - PASSED =====
+2026-10-31 22:42:05,020 : INFO : Browser launched
+2026-10-31 22:42:05,023 : INFO : ===== START: test_open_new_acc =====
+2026-10-31 22:42:10,793 : INFO : New SAVINGS account opened
+2026-10-31 22:42:10,929 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-10-31 22:42:10,929 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-10-31 22:47:40,862 : INFO : Browser launched
+2026-10-31 22:47:40,865 : INFO : ===== START: test_transfer_funds =====
+2026-10-31 22:47:45,001 : INFO : Funds transferred 60
+2026-10-31 22:47:45,144 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-10-31 22:47:45,145 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-10-31 22:48:25,686 : INFO : Browser launched
+2026-10-31 22:48:25,688 : INFO : ===== START: test_transfer_funds =====
+2026-10-31 22:48:30,006 : INFO : Funds transferred 60
+2026-10-31 22:48:30,121 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-10-31 22:48:30,121 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-10-31 22:57:50,739 : INFO : Browser launched
+2026-10-31 22:57:50,742 : INFO : ===== START: test_fund_transactions =====
+2026-10-31 22:57:56,397 : INFO : Fund transactions checked
+2026-10-31 22:57:56,586 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\fund_transactions.png
+2026-10-31 22:57:56,586 : INFO : ===== END: test_fund_transactions - PASSED =====
+2026-10-31 23:01:00,998 : INFO : Browser launched
+2026-10-31 23:01:01,001 : INFO : ===== START: test_update_contact_info =====
+2026-10-31 23:01:06,884 : INFO : Contact info updated
+2026-10-31 23:01:07,072 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-10-31 23:01:07,072 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-10-31 23:04:27,616 : INFO : Browser launched
+2026-10-31 23:04:27,618 : INFO : ===== START: test_request_loan =====
+2026-10-31 23:04:32,352 : INFO : Loan requested 6000
+2026-10-31 23:04:32,517 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-10-31 23:04:32,517 : INFO : ===== END: test_request_loan - PASSED =====
+2026-10-31 23:13:49,074 : INFO : Browser launched
+2026-10-31 23:13:49,079 : INFO : ===== START: test_login =====
+2026-10-31 23:14:00,154 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\login_page.png
+2026-10-31 23:14:00,154 : INFO : ===== END: test_login - PASSED =====
+2026-10-31 23:14:39,648 : INFO : Browser launched
+2026-10-31 23:14:39,651 : INFO : ===== START: test_open_new_acc =====
+2026-10-31 23:14:45,125 : INFO : New SAVINGS account opened
+2026-10-31 23:14:45,263 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-10-31 23:14:45,263 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-10-31 23:15:21,289 : INFO : Browser launched
+2026-10-31 23:15:21,291 : INFO : ===== START: test_transfer_funds =====
+2026-10-31 23:16:26,707 : INFO : Browser launched
+2026-10-31 23:16:26,710 : INFO : ===== START: test_transfer_funds =====
+2026-10-31 23:17:55,097 : INFO : Browser launched
+2026-10-31 23:17:55,100 : INFO : ===== START: test_transfer_funds =====
+2026-10-31 23:18:41,745 : INFO : Browser launched
+2026-10-31 23:18:41,748 : INFO : ===== START: test_transfer_funds =====
+2026-10-31 23:19:16,076 : INFO : Browser launched
+2026-10-31 23:19:16,081 : INFO : ===== START: test_transfer_funds =====
+2026-10-31 23:21:30,046 : INFO : Browser launched
+2026-10-31 23:21:30,050 : INFO : ===== START: test_transfer_funds =====
+2026-10-31 23:21:38,848 : INFO : Funds transferred 60
+2026-10-31 23:21:38,947 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-10-31 23:21:38,947 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-10-31 23:22:11,244 : INFO : Browser launched
+2026-10-31 23:22:11,247 : INFO : ===== START: test_transfer_funds =====
+2026-10-31 23:22:18,675 : INFO : Funds transferred 60
+2026-10-31 23:22:18,779 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-10-31 23:22:18,780 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-10-31 23:23:11,996 : INFO : Browser launched
+2026-10-31 23:23:12,000 : INFO : ===== START: test_bill_pay =====
+2026-10-31 23:24:46,998 : INFO : Browser launched
+2026-10-31 23:24:47,001 : INFO : ===== START: test_bill_pay =====
+2026-10-31 23:24:53,806 : INFO : Bill pay completed
+2026-10-31 23:24:53,911 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-10-31 23:24:53,912 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-10-31 23:25:44,015 : INFO : Browser launched
+2026-10-31 23:25:44,019 : INFO : ===== START: test_fund_transactions =====
+2026-10-31 23:25:50,101 : INFO : Fund transactions checked
+2026-10-31 23:25:50,215 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\fund_transactions.png
+2026-10-31 23:25:50,215 : INFO : ===== END: test_fund_transactions - PASSED =====
+2026-10-31 23:26:30,996 : INFO : Browser launched
+2026-10-31 23:26:30,999 : INFO : ===== START: test_update_contact_info =====
+2026-10-31 23:26:36,383 : INFO : Contact info updated
+2026-10-31 23:26:36,495 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-10-31 23:26:36,496 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-10-31 23:30:12,974 : INFO : Browser launched
+2026-10-31 23:30:12,978 : INFO : ===== START: test_request_loan =====
+2026-10-31 23:30:18,003 : INFO : Loan requested 6000
+2026-10-31 23:30:18,108 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-10-31 23:30:18,108 : INFO : ===== END: test_request_loan - PASSED =====
+2026-11-01 14:35:47,870 : INFO : Browser launched
+2026-11-01 14:35:47,873 : INFO : ===== START: test_registration =====
+2026-11-01 14:35:54,075 : INFO : registration success
+2026-11-01 14:35:54,207 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-11-01 14:35:54,207 : INFO : ===== END: test_registration - PASSED =====
+2026-11-01 14:36:14,236 : INFO : Browser launched
+2026-11-01 14:36:14,239 : INFO : ===== START: test_registration =====
+2026-11-01 14:36:20,752 : INFO : registration success
+2026-11-01 14:36:20,892 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-11-01 14:36:20,893 : INFO : ===== END: test_registration - PASSED =====
+2026-11-01 14:44:17,534 : INFO : Browser launched
+2026-11-01 14:44:17,536 : INFO : ===== START: test_registration =====
+2026-11-01 14:44:24,456 : INFO : ===== START: test_logout =====
+2026-11-01 14:44:29,200 : INFO : Logged out
+2026-11-01 14:44:29,323 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-11-01 14:44:29,324 : INFO : ===== END: test_logout - PASSED =====
+2026-11-01 14:44:29,326 : INFO : ===== START: test_login =====
+2026-11-01 14:44:39,985 : INFO : ===== START: test_open_new_acc =====
+2026-11-01 14:44:41,089 : INFO : ===== START: test_transfer_funds =====
+2026-11-01 14:44:42,163 : INFO : ===== START: test_bill_pay =====
+2026-11-01 14:44:43,240 : INFO : ===== START: test_fund_transactions =====
+2026-11-01 14:44:44,316 : INFO : ===== START: test_update_contact_info =====
+2026-11-01 14:44:45,396 : INFO : ===== START: test_request_loan =====
+2026-11-01 14:50:39,194 : INFO : Browser launched
+2026-11-01 14:50:39,196 : INFO : ===== START: test_registration =====
+2026-11-01 14:50:45,471 : INFO : registration success
+2026-11-01 14:50:45,586 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-11-01 14:50:45,586 : INFO : ===== END: test_registration - PASSED =====
+2026-11-01 14:50:45,590 : INFO : ===== START: test_logout =====
+2026-11-01 14:50:45,838 : INFO : ===== START: test_login =====
+2026-11-01 14:50:58,873 : INFO : ===== START: test_open_new_acc =====
+2026-11-01 14:51:01,144 : INFO : New SAVINGS account opened
+2026-11-01 14:51:01,239 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-11-01 14:51:01,239 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-11-01 14:51:01,242 : INFO : ===== START: test_transfer_funds =====
+2026-11-01 14:51:07,418 : INFO : Funds transferred 60
+2026-11-01 14:51:07,520 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-11-01 14:51:07,521 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-11-01 14:51:07,523 : INFO : ===== START: test_bill_pay =====
+2026-11-01 14:51:09,632 : INFO : Bill pay completed
+2026-11-01 14:51:09,736 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-11-01 14:51:09,736 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-11-01 14:51:09,738 : INFO : ===== START: test_fund_transactions =====
+2026-11-01 14:51:21,664 : INFO : ===== START: test_update_contact_info =====
+2026-11-01 14:51:23,619 : INFO : Contact info updated
+2026-11-01 14:51:23,743 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-11-01 14:51:23,743 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-11-01 14:51:23,746 : INFO : ===== START: test_request_loan =====
+2026-11-01 14:51:25,845 : INFO : Loan requested 6000
+2026-11-01 14:51:25,955 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-11-01 14:51:25,956 : INFO : ===== END: test_request_loan - PASSED =====
+2026-11-01 14:53:33,815 : INFO : Browser launched
+2026-11-01 14:53:33,818 : INFO : ===== START: test_registration =====
+2026-11-01 14:53:39,595 : INFO : registration success
+2026-11-01 14:53:39,713 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-11-01 14:53:39,713 : INFO : ===== END: test_registration - PASSED =====
+2026-11-01 14:53:39,716 : INFO : ===== START: test_logout =====
+2026-11-01 14:53:39,979 : INFO : ===== START: test_login =====
+2026-11-01 14:53:56,478 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\login_page.png
+2026-11-01 14:53:56,478 : INFO : ===== END: test_login - PASSED =====
+2026-11-01 14:53:56,480 : INFO : ===== START: test_open_new_acc =====
+2026-11-01 14:53:58,735 : INFO : New SAVINGS account opened
+2026-11-01 14:53:58,872 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-11-01 14:53:58,872 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-11-01 14:53:58,875 : INFO : ===== START: test_transfer_funds =====
+2026-11-01 14:54:02,647 : INFO : Funds transferred 60
+2026-11-01 14:54:02,889 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-11-01 14:54:02,889 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-11-01 14:54:02,894 : INFO : ===== START: test_bill_pay =====
+2026-11-01 14:54:05,612 : INFO : Bill pay completed
+2026-11-01 14:54:05,784 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-11-01 14:54:05,785 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-11-01 14:54:05,788 : INFO : ===== START: test_fund_transactions =====
+2026-11-01 14:54:17,568 : INFO : ===== START: test_update_contact_info =====
+2026-11-01 14:54:20,144 : INFO : Contact info updated
+2026-11-01 14:54:20,311 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-11-01 14:54:20,311 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-11-01 14:54:20,315 : INFO : ===== START: test_request_loan =====
+2026-11-01 14:54:21,868 : INFO : Loan requested 6000
+2026-11-01 14:54:22,014 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-11-01 14:54:22,014 : INFO : ===== END: test_request_loan - PASSED =====
+2026-11-01 14:55:55,721 : INFO : Browser launched
+2026-11-01 14:55:55,723 : INFO : ===== START: test_registration =====
+2026-11-01 14:56:03,316 : INFO : ===== START: test_logout =====
+2026-11-01 14:56:03,321 : INFO : ===== START: test_login =====
+2026-11-01 14:56:13,350 : INFO : ===== START: test_open_new_acc =====
+2026-11-01 14:56:13,455 : INFO : ===== START: test_transfer_funds =====
+2026-11-01 14:56:13,542 : INFO : ===== START: test_bill_pay =====
+2026-11-01 14:56:13,607 : INFO : ===== START: test_fund_transactions =====
+2026-11-01 14:56:13,654 : INFO : ===== START: test_update_contact_info =====
+2026-11-01 14:56:13,709 : INFO : ===== START: test_request_loan =====
+2026-11-01 14:56:39,076 : INFO : Browser launched
+2026-11-01 14:56:39,078 : INFO : ===== START: test_registration =====
+2026-11-01 14:56:44,959 : INFO : registration success
+2026-11-01 14:56:45,094 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-11-01 14:56:45,095 : INFO : ===== END: test_registration - PASSED =====
+2026-11-01 14:56:45,098 : INFO : ===== START: test_logout =====
+2026-11-01 14:56:45,372 : INFO : ===== START: test_login =====
+2026-11-01 14:57:00,292 : INFO : ===== START: test_open_new_acc =====
+2026-11-01 14:57:03,213 : INFO : New SAVINGS account opened
+2026-11-01 14:57:03,397 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-11-01 14:57:03,398 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-11-01 14:57:03,400 : INFO : ===== START: test_transfer_funds =====
+2026-11-01 14:57:06,723 : INFO : Funds transferred 60
+2026-11-01 14:57:06,884 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-11-01 14:57:06,884 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-11-01 14:57:06,887 : INFO : ===== START: test_bill_pay =====
+2026-11-01 14:57:09,287 : INFO : Bill pay completed
+2026-11-01 14:57:09,428 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-11-01 14:57:09,428 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-11-01 14:57:09,432 : INFO : ===== START: test_fund_transactions =====
+2026-11-01 14:57:21,223 : INFO : ===== START: test_update_contact_info =====
+2026-11-01 14:57:23,267 : INFO : Contact info updated
+2026-11-01 14:57:23,398 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-11-01 14:57:23,398 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-11-01 14:57:23,400 : INFO : ===== START: test_request_loan =====
+2026-11-01 14:57:24,817 : INFO : Loan requested 6000
+2026-11-01 14:57:24,990 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-11-01 14:57:24,990 : INFO : ===== END: test_request_loan - PASSED =====
+2026-11-01 14:58:07,235 : INFO : Browser launched
+2026-11-01 14:58:07,238 : INFO : ===== START: test_logout =====
+2026-11-01 14:59:00,970 : INFO : Browser launched
+2026-11-01 14:59:00,972 : INFO : ===== START: test_registration =====
+2026-11-01 14:59:06,806 : INFO : registration success
+2026-11-01 14:59:06,898 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-11-01 14:59:06,899 : INFO : ===== END: test_registration - PASSED =====
+2026-11-01 14:59:29,140 : INFO : Browser launched
+2026-11-01 14:59:29,143 : INFO : ===== START: test_registration =====
+2026-11-01 14:59:35,815 : INFO : registration success
+2026-11-01 14:59:35,926 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-11-01 14:59:35,926 : INFO : ===== END: test_registration - PASSED =====
+2026-11-01 15:01:48,349 : INFO : Browser launched
+2026-11-01 15:01:48,351 : INFO : ===== START: test_registration =====
+2026-11-01 15:01:54,999 : INFO : registration success
+2026-11-01 15:01:55,103 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-11-01 15:01:55,103 : INFO : ===== END: test_registration - PASSED =====
+2026-11-01 15:01:55,106 : INFO : ===== START: test_logout =====
+2026-11-01 15:01:55,357 : INFO : ===== START: test_login =====
+2026-11-01 15:02:08,408 : INFO : ===== START: test_open_new_acc =====
+2026-11-01 15:02:11,728 : INFO : New SAVINGS account opened
+2026-11-01 15:02:11,874 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-11-01 15:02:11,874 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-11-01 15:02:11,877 : INFO : ===== START: test_transfer_funds =====
+2026-11-01 15:02:15,388 : INFO : Funds transferred 60
+2026-11-01 15:02:15,513 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-11-01 15:02:15,513 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-11-01 15:02:15,516 : INFO : ===== START: test_bill_pay =====
+2026-11-01 15:02:17,706 : INFO : Bill pay completed
+2026-11-01 15:02:17,855 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-11-01 15:02:17,855 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-11-01 15:02:17,858 : INFO : ===== START: test_fund_transactions =====
+2026-11-01 15:02:29,537 : INFO : ===== START: test_update_contact_info =====
+2026-11-01 15:02:34,528 : INFO : Contact info updated
+2026-11-01 15:02:34,677 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-11-01 15:02:34,677 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-11-01 15:02:34,679 : INFO : ===== START: test_request_loan =====
+2026-11-01 15:02:36,342 : INFO : Loan requested 6000
+2026-11-01 15:02:36,474 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-11-01 15:02:36,474 : INFO : ===== END: test_request_loan - PASSED =====
+2026-11-01 15:05:59,230 : INFO : Browser launched
+2026-11-01 15:05:59,232 : INFO : ===== START: test_registration =====
+2026-11-01 15:06:06,079 : INFO : registration success
+2026-11-01 15:06:06,199 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-11-01 15:06:06,200 : INFO : ===== END: test_registration - PASSED =====
+2026-11-01 15:06:06,204 : INFO : ===== START: test_logout =====
+2026-11-01 15:06:07,911 : INFO : Logged out
+2026-11-01 15:06:08,083 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-11-01 15:06:08,084 : INFO : ===== END: test_logout - PASSED =====
+2026-11-01 15:06:08,087 : INFO : ===== START: test_login =====
+2026-11-01 15:06:19,095 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\login_page.png
+2026-11-01 15:06:19,095 : INFO : ===== END: test_login - PASSED =====
+2026-11-01 15:06:19,098 : INFO : ===== START: test_open_new_acc =====
+2026-11-01 15:06:21,279 : INFO : New SAVINGS account opened
+2026-11-01 15:06:21,381 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-11-01 15:06:21,381 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-11-01 15:06:21,385 : INFO : ===== START: test_transfer_funds =====
+2026-11-01 15:06:24,671 : INFO : Funds transferred 60
+2026-11-01 15:06:24,769 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-11-01 15:06:24,770 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-11-01 15:06:24,773 : INFO : ===== START: test_bill_pay =====
+2026-11-01 15:06:29,601 : INFO : Bill pay completed
+2026-11-01 15:06:29,711 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-11-01 15:06:29,712 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-11-01 15:06:29,714 : INFO : ===== START: test_fund_transactions =====
+2026-11-01 15:06:44,000 : INFO : ===== START: test_update_contact_info =====
+2026-11-01 15:06:47,385 : INFO : Contact info updated
+2026-11-01 15:06:47,477 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-11-01 15:06:47,478 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-11-01 15:06:47,480 : INFO : ===== START: test_request_loan =====
+2026-11-01 15:06:50,641 : INFO : Loan requested 6000
+2026-11-01 15:06:50,736 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-11-01 15:06:50,736 : INFO : ===== END: test_request_loan - PASSED =====
+2026-11-01 15:08:20,451 : INFO : Browser launched
+2026-11-01 15:08:20,454 : INFO : ===== START: test_registration =====
+2026-11-01 15:08:27,132 : INFO : registration success
+2026-11-01 15:08:27,290 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-11-01 15:08:27,291 : INFO : ===== END: test_registration - PASSED =====
+2026-11-01 15:08:27,294 : INFO : ===== START: test_logout =====
+2026-11-01 15:08:31,022 : INFO : Logged out
+2026-11-01 15:08:31,176 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-11-01 15:08:31,177 : INFO : ===== END: test_logout - PASSED =====
+2026-11-01 15:08:31,180 : INFO : ===== START: test_login =====
+2026-11-01 15:08:41,581 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\login_page.png
+2026-11-01 15:08:41,581 : INFO : ===== END: test_login - PASSED =====
+2026-11-01 15:08:41,587 : INFO : ===== START: test_open_new_acc =====
+2026-11-01 15:08:43,785 : INFO : New SAVINGS account opened
+2026-11-01 15:08:43,879 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-11-01 15:08:43,879 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-11-01 15:08:43,881 : INFO : ===== START: test_transfer_funds =====
+2026-11-01 15:08:47,158 : INFO : Funds transferred 60
+2026-11-01 15:08:47,280 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-11-01 15:08:47,281 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-11-01 15:08:47,284 : INFO : ===== START: test_bill_pay =====
+2026-11-01 15:08:49,570 : INFO : Bill pay completed
+2026-11-01 15:08:49,664 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-11-01 15:08:49,664 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-11-01 15:08:49,666 : INFO : ===== START: test_fund_transactions =====
+2026-11-01 15:08:53,177 : INFO : Fund transactions checked
+2026-11-01 15:08:53,305 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\fund_transactions.png
+2026-11-01 15:08:53,305 : INFO : ===== END: test_fund_transactions - PASSED =====
+2026-11-01 15:08:53,310 : INFO : ===== START: test_update_contact_info =====
+2026-11-01 15:08:56,530 : INFO : Contact info updated
+2026-11-01 15:08:56,615 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-11-01 15:08:56,615 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-11-01 15:08:56,618 : INFO : ===== START: test_request_loan =====
+2026-11-01 15:08:59,905 : INFO : Loan requested 6000
+2026-11-01 15:09:00,038 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-11-01 15:09:00,038 : INFO : ===== END: test_request_loan - PASSED =====
+2026-11-01 15:09:00,041 : INFO : ===== START: test_logout =====
+2026-11-01 15:09:01,074 : INFO : Logged out
+2026-11-01 15:09:01,231 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-11-01 15:09:01,231 : INFO : ===== END: test_logout - PASSED =====
+2026-11-01 15:15:13,014 : INFO : Browser launched
+2026-11-01 15:15:13,016 : INFO : ===== START: test_registration =====
+2026-11-01 15:15:21,576 : INFO : registration success
+2026-11-01 15:15:21,730 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-11-01 15:15:21,730 : INFO : ===== END: test_registration - PASSED =====
+2026-11-01 15:15:27,095 : INFO : Browser launched
+2026-11-01 15:15:27,096 : INFO : ===== START: test_logout =====
+2026-11-01 15:15:42,215 : INFO : Browser launched
+2026-11-01 15:15:42,217 : INFO : ===== START: test_login =====
+2026-11-01 15:15:50,311 : INFO : Browser launched
+2026-11-01 15:15:50,313 : INFO : ===== START: test_open_new_acc =====
+2026-11-01 15:15:55,789 : INFO : Browser launched
+2026-11-01 15:15:55,791 : INFO : ===== START: test_transfer_funds =====
+2026-11-01 15:16:11,109 : INFO : Browser launched
+2026-11-01 15:16:11,115 : INFO : ===== START: test_bill_pay =====
+2026-11-01 15:16:26,543 : INFO : Browser launched
+2026-11-01 15:16:26,545 : INFO : ===== START: test_fund_transactions =====
+2026-11-01 15:16:41,644 : INFO : Browser launched
+2026-11-01 15:16:41,649 : INFO : ===== START: test_update_contact_info =====
+2026-11-01 15:16:52,040 : INFO : Browser launched
+2026-11-01 15:16:52,041 : INFO : ===== START: test_request_loan =====
+2026-11-01 15:16:59,224 : INFO : Browser launched
+2026-11-01 15:16:59,225 : INFO : ===== START: test_logout =====
+2026-11-01 15:17:04,866 : INFO : Browser launched
+2026-11-01 15:17:04,869 : INFO : Logger started successfully
+2026-11-01 15:17:04,869 : INFO : ParaBank application test started
+2026-11-01 15:17:05,038 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\test_logger_check.png
+2026-11-01 15:17:05,039 : WARNING : This is a warning message
+2026-11-01 15:17:05,039 : ERROR : This is an error message
+2026-11-01 15:17:05,040 : INFO : Logger test completed
+2026-11-01 15:19:06,235 : INFO : Browser launched
+2026-11-01 15:19:06,237 : INFO : ===== START: test_registration =====
+2026-11-01 15:19:12,433 : INFO : registration success
+2026-11-01 15:19:12,533 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-11-01 15:19:12,534 : INFO : ===== END: test_registration - PASSED =====
+2026-11-01 15:19:12,537 : INFO : ===== START: test_logout =====
+2026-11-01 15:19:13,566 : INFO : Logged out
+2026-11-01 15:19:13,722 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-11-01 15:19:13,722 : INFO : ===== END: test_logout - PASSED =====
+2026-11-01 15:19:13,726 : INFO : ===== START: test_login =====
+2026-11-01 15:19:24,226 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\login_page.png
+2026-11-01 15:19:24,227 : INFO : ===== END: test_login - PASSED =====
+2026-11-01 15:19:24,231 : INFO : ===== START: test_open_new_acc =====
+2026-11-01 15:19:26,478 : INFO : New SAVINGS account opened
+2026-11-01 15:19:26,578 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-11-01 15:19:26,578 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-11-01 15:19:26,581 : INFO : ===== START: test_transfer_funds =====
+2026-11-01 15:19:30,255 : INFO : Funds transferred 60
+2026-11-01 15:19:30,356 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-11-01 15:19:30,356 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-11-01 15:19:30,359 : INFO : ===== START: test_bill_pay =====
+2026-11-01 15:19:32,995 : INFO : Bill pay completed
+2026-11-01 15:19:33,102 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-11-01 15:19:33,102 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-11-01 15:19:33,105 : INFO : ===== START: test_fund_transactions =====
+2026-11-01 15:19:35,511 : INFO : Fund transactions checked
+2026-11-01 15:19:35,641 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\fund_transactions.png
+2026-11-01 15:19:35,641 : INFO : ===== END: test_fund_transactions - PASSED =====
+2026-11-01 15:19:35,644 : INFO : ===== START: test_update_contact_info =====
+2026-11-01 15:19:37,884 : INFO : Contact info updated
+2026-11-01 15:19:37,983 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-11-01 15:19:37,983 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-11-01 15:19:37,985 : INFO : ===== START: test_request_loan =====
+2026-11-01 15:19:39,276 : INFO : Loan requested 6000
+2026-11-01 15:19:39,370 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-11-01 15:19:39,371 : INFO : ===== END: test_request_loan - PASSED =====
+2026-11-01 15:19:39,372 : INFO : ===== START: test_logout =====
+2026-11-01 15:19:40,094 : INFO : Logged out
+2026-11-01 15:19:40,261 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-11-01 15:19:40,262 : INFO : ===== END: test_logout - PASSED =====
+2026-11-01 15:19:40,266 : INFO : Logger started successfully
+2026-11-01 15:19:40,267 : INFO : ParaBank application test started
+2026-11-01 15:19:40,452 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\test_logger_check.png
+2026-11-01 15:19:40,453 : WARNING : This is a warning message
+2026-11-01 15:19:40,453 : ERROR : This is an error message
+2026-11-01 15:19:40,453 : INFO : Logger test completed
+2026-11-02 16:50:43,744 : INFO : Browser launched
+2026-11-02 16:50:43,747 : INFO : ===== START: test_registration =====
+2026-11-02 16:50:52,551 : INFO : registration success
+2026-11-02 16:50:52,710 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-11-02 16:50:52,710 : INFO : ===== END: test_registration - PASSED =====
+2026-11-02 16:50:52,716 : INFO : ===== START: test_logout =====
+2026-11-02 16:50:53,627 : INFO : Logged out
+2026-11-02 16:50:53,843 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-11-02 16:50:53,843 : INFO : ===== END: test_logout - PASSED =====
+2026-11-02 16:50:53,850 : INFO : ===== START: test_login =====
+2026-11-02 16:51:04,508 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\login_page.png
+2026-11-02 16:51:04,508 : INFO : ===== END: test_login - PASSED =====
+2026-11-02 16:51:04,515 : INFO : ===== START: test_open_new_acc =====
+2026-11-02 16:51:07,072 : INFO : New SAVINGS account opened
+2026-11-02 16:51:07,208 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-11-02 16:51:07,208 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-11-02 16:51:07,216 : INFO : ===== START: test_transfer_funds =====
+2026-11-02 16:51:10,796 : INFO : Funds transferred 60
+2026-11-02 16:51:10,905 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-11-02 16:51:10,906 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-11-02 16:51:10,909 : INFO : ===== START: test_bill_pay =====
+2026-11-02 16:51:13,509 : INFO : Bill pay completed
+2026-11-02 16:51:13,649 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-11-02 16:51:13,649 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-11-02 16:51:13,653 : INFO : ===== START: test_fund_transactions =====
+2026-11-02 16:51:15,913 : INFO : Fund transactions checked
+2026-11-02 16:51:16,021 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\fund_transactions.png
+2026-11-02 16:51:16,021 : INFO : ===== END: test_fund_transactions - PASSED =====
+2026-11-02 16:51:16,024 : INFO : ===== START: test_update_contact_info =====
+2026-11-02 16:51:18,236 : INFO : Contact info updated
+2026-11-02 16:51:18,357 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-11-02 16:51:18,358 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-11-02 16:51:18,363 : INFO : ===== START: test_request_loan =====
+2026-11-02 16:51:19,993 : INFO : Loan requested 6000
+2026-11-02 16:51:20,180 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\request_loan.png
+2026-11-02 16:51:20,180 : INFO : ===== END: test_request_loan - PASSED =====
+2026-11-02 16:51:20,186 : INFO : ===== START: test_logout =====
+2026-11-02 16:51:21,458 : INFO : Logged out
+2026-11-02 16:51:21,652 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-11-02 16:51:21,652 : INFO : ===== END: test_logout - PASSED =====
+2026-11-02 16:51:21,660 : INFO : Logger started successfully
+2026-11-02 16:51:21,661 : INFO : ParaBank application test started
+2026-11-02 16:51:21,883 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\test_logger_check.png
+2026-11-02 16:51:21,884 : WARNING : This is a warning message
+2026-11-02 16:51:21,884 : ERROR : This is an error message
+2026-11-02 16:51:21,885 : INFO : Logger test completed
+2026-11-03 13:48:46,989 : INFO : Browser launched
+2026-11-03 13:48:46,992 : INFO : ===== START: test_registration =====
+2026-11-03 13:48:53,785 : INFO : ===== START: test_logout =====
+2026-11-03 13:48:53,995 : INFO : ===== START: test_login =====
+2026-11-03 13:48:57,127 : INFO : ===== START: test_open_new_acc =====
+2026-11-03 13:48:57,258 : INFO : ===== START: test_transfer_funds =====
+2026-11-03 13:48:57,372 : INFO : ===== START: test_bill_pay =====
+2026-11-03 13:48:57,500 : INFO : ===== START: test_fund_transactions =====
+2026-11-03 13:48:57,606 : INFO : ===== START: test_update_contact_info =====
+2026-11-03 13:48:57,690 : INFO : ===== START: test_request_loan =====
+2026-11-03 13:48:57,788 : INFO : ===== START: test_logout =====
+2026-11-03 13:48:57,854 : INFO : Logger started successfully
+2026-11-03 13:48:57,855 : INFO : ParaBank application test started
+2026-11-03 14:03:59,648 : INFO : Browser launched
+2026-11-03 14:03:59,649 : INFO : ===== START: test_registration =====
+2026-11-03 14:04:07,316 : INFO : ===== START: test_logout =====
+2026-11-03 14:04:17,391 : INFO : ===== START: test_login =====
+2026-11-03 14:04:28,246 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\login_page.png
+2026-11-03 14:04:28,247 : INFO : ===== END: test_login - PASSED =====
+2026-11-03 14:04:28,249 : INFO : ===== START: test_open_new_acc =====
+2026-11-03 14:04:31,784 : INFO : New SAVINGS account opened
+2026-11-03 14:04:31,964 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-11-03 14:04:31,965 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-11-03 14:04:31,967 : INFO : ===== START: test_transfer_funds =====
+2026-11-03 14:04:36,342 : INFO : Funds transferred 60
+2026-11-03 14:04:36,496 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-11-03 14:04:36,496 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-11-03 14:04:36,500 : INFO : ===== START: test_bill_pay =====
+2026-11-03 14:04:39,273 : INFO : Bill pay completed
+2026-11-03 14:04:39,485 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-11-03 14:04:39,485 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-11-03 14:04:39,488 : INFO : ===== START: test_fund_transactions =====
+2026-11-03 14:04:46,334 : INFO : ===== START: test_update_contact_info =====
+2026-11-03 14:04:46,400 : INFO : ===== START: test_request_loan =====
+2026-11-03 14:04:46,512 : INFO : ===== START: test_logout =====
+2026-11-03 14:04:59,671 : INFO : Browser launched
+2026-11-03 14:04:59,675 : INFO : ===== START: test_registration =====
+2026-11-03 14:05:06,551 : INFO : registration success
+2026-11-03 14:05:06,688 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\register.png
+2026-11-03 14:05:06,688 : INFO : ===== END: test_registration - PASSED =====
+2026-11-03 14:05:06,693 : INFO : ===== START: test_logout =====
+2026-11-03 14:05:08,064 : INFO : Logged out
+2026-11-03 14:05:08,270 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-11-03 14:05:08,270 : INFO : ===== END: test_logout - PASSED =====
+2026-11-03 14:05:08,274 : INFO : ===== START: test_login =====
+2026-11-03 14:05:19,113 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\login_page.png
+2026-11-03 14:05:19,113 : INFO : ===== END: test_login - PASSED =====
+2026-11-03 14:05:19,117 : INFO : ===== START: test_open_new_acc =====
+2026-11-03 14:05:22,153 : INFO : New SAVINGS account opened
+2026-11-03 14:05:22,287 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\new_account.png
+2026-11-03 14:05:22,287 : INFO : ===== END: test_open_new_acc - PASSED =====
+2026-11-03 14:05:22,291 : INFO : ===== START: test_transfer_funds =====
+2026-11-03 14:05:25,817 : INFO : Funds transferred 60
+2026-11-03 14:05:25,953 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\transfer_fund.png
+2026-11-03 14:05:25,954 : INFO : ===== END: test_transfer_funds - PASSED =====
+2026-11-03 14:05:25,958 : INFO : ===== START: test_bill_pay =====
+2026-11-03 14:05:28,966 : INFO : Bill pay completed
+2026-11-03 14:05:29,094 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\bill_pay.png
+2026-11-03 14:05:29,094 : INFO : ===== END: test_bill_pay - PASSED =====
+2026-11-03 14:05:29,098 : INFO : ===== START: test_fund_transactions =====
+2026-11-03 14:05:41,313 : INFO : ===== START: test_update_contact_info =====
+2026-11-03 14:05:43,823 : INFO : Contact info updated
+2026-11-03 14:05:43,949 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\update_contact_info.png
+2026-11-03 14:05:43,949 : INFO : ===== END: test_update_contact_info - PASSED =====
+2026-11-03 14:05:43,952 : INFO : ===== START: test_request_loan =====
+2026-11-03 14:05:46,771 : INFO : ===== START: test_logout =====
+2026-11-03 14:05:48,403 : INFO : Logged out
+2026-11-03 14:05:48,597 : INFO : Screenshot saved: C:\Users\gakga\PycharmProjects\Automationproject\screenshots\logout.png
+2026-11-03 14:05:48,597 : INFO : ===== END: test_logout - PASSED =====
+2026-11-03 14:17:42,681 : INFO : ===== START: test_registration =====
+2026-11-03 14:17:49,564 : INFO : registration success
+2026-11-03 14:17:49,697 : INFO : ===== END: test_registration - PASSED =====
+2026-11-03 14:17:49,702 : INFO : ===== START: test_logout =====
+2026-11-03 14:17:51,030 : INFO : Logged out
+2026-11-03 14:17:51,219 : INFO : ===== END: test_logout - PASSED =====
+2026-11-03 14:17:51,223 : INFO : ===== START: test_login =====
+2026-11-03 14:18:11,622 : INFO : ===== START: test_open_new_acc =====
+2026-11-03 14:18:16,944 : INFO : ===== START: test_transfer_funds =====
+2026-11-03 14:18:17,012 : INFO : ===== START: test_bill_pay =====
+2026-11-03 14:18:17,079 : INFO : ===== START: test_fund_transactions =====
+2026-11-03 14:18:17,163 : INFO : ===== START: test_update_contact_info =====
+2026-11-03 14:18:17,262 : INFO : ===== START: test_request_loan =====
+2026-11-03 14:18:17,357 : INFO : ===== START: test_logout =====
+2026-11-03 14:33:04,536 : INFO : ===== START: test_registration =====
+2026-11-03 14:33:11,603 : INFO : registration success
+2026-11-03 14:33:11,737 : INFO : ===== END: test_registration - PASSED =====
+2026-11-03 14:33:11,742 : INFO : ===== START: test_logout =====
+2026-11-03 14:33:13,036 : INFO : Logged out
+2026-11-03 14:33:13,229 : INFO : ===== END: test_logout - PASSED =====
+2026-11-03 14:33:13,233 : INFO : ===== START: test_login =====
+2026-11-03 14:33:24,658 : INFO : ===== START: test_open_new_acc =====
+2026-11-03 14:33:24,756 : INFO : ===== START: test_transfer_funds =====
+2026-11-03 14:33:24,900 : INFO : ===== START: test_bill_pay =====
+2026-11-03 14:33:25,100 : INFO : ===== START: test_fund_transactions =====
+2026-11-03 14:33:25,166 : INFO : ===== START: test_update_contact_info =====
+2026-11-03 14:33:25,220 : INFO : ===== START: test_request_loan =====
+2026-11-03 14:33:25,282 : INFO : ===== START: test_logout =====
+2026-11-03 14:49:01,343 : INFO : ===== START: test_registration =====
+2026-11-03 14:49:07,749 : INFO : registration success
+2026-11-03 14:49:07,891 : INFO : ===== END: test_registration - PASSED =====
+2026-11-03 14:49:07,897 : INFO : ===== START: test_logout =====
+2026-11-03 14:49:09,415 : INFO : Logged out
+2026-11-03 14:49:09,605 : INFO : ===== END: test_logout - PASSED =====
+2026-11-03 14:49:10,086 : INFO : ===== START: test_open_new_acc =====
+2026-11-03 14:49:20,156 : INFO : ===== START: test_transfer_funds =====
+2026-11-03 14:49:30,196 : INFO : ===== START: test_bill_pay =====
+2026-11-03 14:49:40,250 : INFO : ===== START: test_fund_transactions =====
+2026-11-03 14:49:50,332 : INFO : ===== START: test_update_contact_info =====
+2026-11-03 14:50:00,365 : INFO : ===== START: test_request_loan =====
+2026-11-03 14:50:10,435 : INFO : ===== START: test_logout =====
+2026-11-03 14:52:08,722 : INFO : Testing with Dheecodinglab1214
+2026-11-03 14:56:04,968 : INFO : ===== START: test_registration =====
+2026-11-03 14:56:12,306 : INFO : registration success
+2026-11-03 14:56:12,419 : INFO : ===== END: test_registration - PASSED =====
+2026-11-03 14:56:12,423 : INFO : ===== START: test_logout =====
+2026-11-03 14:56:13,971 : INFO : Logged out
+2026-11-03 14:56:14,207 : INFO : ===== END: test_logout - PASSED =====
+2026-11-03 14:56:14,228 : INFO : Testing with Dheecodinglab114
+2026-11-03 14:56:27,408 : INFO : ===== START: test_open_new_acc =====
+2026-11-03 14:56:27,496 : INFO : ===== START: test_transfer_funds =====
+2026-11-03 14:56:27,579 : INFO : ===== START: test_bill_pay =====
+2026-11-03 14:56:27,650 : INFO : ===== START: test_fund_transactions =====
+2026-11-03 14:56:27,724 : INFO : ===== START: test_update_contact_info =====
+2026-11-03 14:56:27,796 : INFO : ===== START: test_request_loan =====
+2026-11-03 14:56:27,892 : INFO : ===== START: test_logout =====
+2026-11-03 22:54:05,693 : INFO : ===== START: test_registration =====
+2026-11-03 22:54:12,809 : INFO : ===== START: test_logout =====
+2026-11-03 22:54:23,004 : INFO : Testing with Dheecodinglab114
+2026-11-03 22:54:26,275 : INFO : ===== START: test_open_new_acc =====
+2026-11-03 22:54:26,449 : INFO : ===== START: test_transfer_funds =====
+2026-11-03 22:54:26,600 : INFO : ===== START: test_bill_pay =====
+2026-11-03 22:54:26,769 : INFO : ===== START: test_fund_transactions =====
+2026-11-03 22:54:26,959 : INFO : ===== START: test_update_contact_info =====
+2026-11-03 22:54:27,116 : INFO : ===== START: test_request_loan =====
+2026-11-03 22:54:27,280 : INFO : ===== START: test_logout =====
+2026-11-04 13:54:28,047 : INFO : ===== START: test_registration =====
+2026-11-04 13:54:36,489 : INFO : registration success
+2026-11-04 13:54:36,650 : INFO : ===== END: test_registration - PASSED =====
+2026-11-04 13:54:36,657 : INFO : ===== START: test_logout =====
+2026-11-04 13:54:38,550 : INFO : Logged out
+2026-11-04 13:54:38,750 : INFO : ===== END: test_logout - PASSED =====
+2026-11-04 13:54:38,893 : INFO : Testing with Dheecodinglab114
+2026-11-04 13:55:00,206 : INFO : ===== START: test_open_new_acc =====
+2026-11-04 13:55:09,061 : INFO : ===== START: test_transfer_funds =====
+2026-11-04 13:55:09,161 : INFO : ===== START: test_bill_pay =====
+2026-11-04 13:55:09,251 : INFO : ===== START: test_fund_transactions =====
+2026-11-04 13:55:09,342 : INFO : ===== START: test_update_contact_info =====
+2026-11-04 13:55:09,469 : INFO : ===== START: test_request_loan =====
+2026-11-04 13:55:09,562 : INFO : ===== START: test_logout =====
